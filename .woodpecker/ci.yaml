@@ -1,0 +1,15 @@
+# OPS-1648: Woodpecker CI mirroring .github/workflows/deploy.yml `build`. The Ryzen deploy
+# publisher's `woodpecker` gate publishes a master SHA only after its push pipeline succeeds;
+# the pull_request run is this repository's only PR check (`ci/woodpecker/pr/ci`).
+# Runs in a disposable Ryzen KVM worker; no secrets, no deploy steps.
+when:
+  - event: pull_request
+  - event: push
+    branch: master
+
+steps:
+  - name: build
+    image: docker.io/library/node:18-bookworm-slim
+    commands:
+      - npm ci
+      - npm run build
