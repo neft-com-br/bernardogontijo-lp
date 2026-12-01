@@ -10,7 +10,7 @@ This repository holds only the CI side: `.woodpecker/ci.yaml` (merged in #3 as 7
 The master SHA of this change runs `.woodpecker/ci.yaml` to `success` (Woodpecker repo id 2) and the publisher receipt for that SHA shows `result: published` with `gate: woodpecker#<pipeline>`.
 
 ## Decisions and findings
-- The earlier cutover (#2, d5937ec2) set `DEPLOY_PROVIDER_BERNARDOGONTIJO_LP=woodpecker`, so the Actions deploy job is skipped and the Ryzen publisher is the only publication path.
+- Single publication path: the repository variable `DEPLOY_PROVIDER_BERNARDOGONTIJO_LP` is `woodpecker` (read via `gh api repos/neft-com-br/bernardogontijo-lp/actions/variables/DEPLOY_PROVIDER_BERNARDOGONTIJO_LP` on 30/11), and the Actions run for 749a33bb (46505797707) shows `build success`, `deploy skipped`. The #2 merge (d5937ec2) only unguarded the `build` job; the `deploy` job condition (`.github/workflows/deploy.yml:50`) is what reads the variable.
 - 749a33bb was published under `gate: base-head+ci:1` because services.json still had the Actions gate at that moment; the Woodpecker-gated path is proven only by a later master SHA.
 - Repository has no gitlink (Woodpecker clone inits submodules).
 
