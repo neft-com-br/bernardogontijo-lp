@@ -19,7 +19,7 @@ src/components/Header.tsx:13 reads restored scroll position. src/pages/index.tsx
 Next build passed (21 pages). Static HTML checked. Contrast 6.53 to 16.71. TypeScript passed. Chromium 1440 and 390 passed anchor, keyboard, overflow and reduced motion checks. Evidence in ~/artifacts/LIFE-91/preview*.png.
 
 ## Delivery and next steps
-Verify Woodpecker master publication via version.json (publisher host.py exports GIT_SHA).
+Include a visible Hextrue reference and verify the link on the live page. Verify Woodpecker master publication via version.json (publisher host.py exports GIT_SHA).
 
 ## Memory
 agent:20261212180152172480 — publisher and repository contract. Original checkout index and files matched historical tree 5943636. Re-enrolled both paths via prepare to record checkout migration. Original source files untouched.

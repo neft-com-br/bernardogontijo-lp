@@ -1,6 +1,6 @@
 import Head from 'next/head';
 import Image from 'next/image';
-import { ArrowDown, ArrowUpRight, AudioLines, Video, CalendarCheck, Sprout } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, AudioLines, Video, CalendarCheck, Sprout, ShieldCheck } from 'lucide-react';
 
 const products = [
   { name: 'Neft', domain: 'neft.com.br', Icon: AudioLines, text: 'Atendimento para empresas e concessionárias. A equipe acompanha as conversas e assume quando o cliente precisa falar com uma pessoa.' },
@@ -59,11 +59,16 @@ export default function Home() {
       </section>
       <section id="produtos">
         <small>Portfólio</small>
-        <h2>Produtos que construímos</h2>
+        <h2>Produtos e empresas</h2>
         {products.map(({name, domain, Icon, text}) =>
           <a className="product" href={'https://' + domain + '/'} key={domain}>
             <Icon/><h3>{name}</h3><p>{text}</p><ArrowUpRight/>
           </a>)}
+        <a className="product" href="https://hextrue.com">
+          <ShieldCheck/><h3>Hextrue</h3>
+          <p>Segurança digital para empresas. A Hextrue realiza testes de segurança, monitora ameaças e ajuda equipes a responder a incidentes.</p>
+          <ArrowUpRight/>
+        </a>
       </section>
       <section id="sobre">
         <small>Sobre mim</small>
