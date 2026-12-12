@@ -1,15 +1,14 @@
 import React, { useEffect } from 'react';
 import type { AppProps } from 'next/app';
 import Head from 'next/head';
+import { useRouter } from "next/router";
+import "../portfolio.css";
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import '../index.css'; // Adjust this path if your CSS is located elsewhere
 
 function MyApp({ Component, pageProps }: AppProps) {
-  // Efeito para rolar para o topo ao carregar a página
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+  const { pathname } = useRouter();
 
   useEffect(() => {
     // Intersection Observer for scroll animations
@@ -32,6 +31,7 @@ function MyApp({ Component, pageProps }: AppProps) {
     };
   }, []);
 
+  if (pathname === "/") return <Component {...pageProps} />;
   return (
     <div className="min-h-screen bg-noir-deep text-cream flex flex-col font-body">
       <Head>

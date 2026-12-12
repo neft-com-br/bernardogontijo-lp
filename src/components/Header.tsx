@@ -12,6 +12,7 @@ const Header = () => {
     if (typeof window === 'undefined') return;
     const handleScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener('scroll', handleScroll);
+    handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -19,7 +20,6 @@ const Header = () => {
     { name: 'Sobre', href: '/#sobre' },
     { name: 'Produtos', href: '/#produtos' },
     { name: 'Trajetória', href: '/#experiencia' },
-    { name: 'Consultoria de IA', href: '/consultoria/' },
     { name: 'Contato', href: '/#contato' },
   ];
 

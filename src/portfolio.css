@@ -1,0 +1,64 @@
+html:has(.folio) {color-scheme:light}
+body:has(.folio){background:#faf9f5;color-scheme:light}
+body:has(.folio)::before {display:none}
+.folio {
+  --blue:#214bd7;
+  background:#faf9f5;
+  color:#151921;
+  padding:0 max(6vw, (100vw - 1180px)/2);
+  font: 500 17px/1.45 Outfit, Arial, sans-serif;
+}
+.folio ::selection{background:#d4e0ff;color:#151921}
+.folio header,.folio nav,.folio a{display:flex;align-items:center;gap:12px}
+.folio header,.folio footer nav{justify-content:space-between;border-bottom:1px solid #cdcec9;padding:22px 0}
+.folio nav{gap:38px}
+.folio a:hover,.folio span,.folio small,.folio .product svg,.folio footer>a{color:var(--blue)}
+.folio a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.folio .mark{font:bold 34px Arial;letter-spacing:-3px;gap:1px}
+.folio section,.folio footer{padding:90px 0;border-bottom:1px solid #cdcec9}
+.folio .intro{display:grid;grid-template-columns:55% 38%;justify-content:space-between;align-items:center;padding:clamp(50px,6vw,94px) 0}
+.folio small{display:flex;align-items:center;gap:12px;font:bold 12px/1.5 Arial;text-transform:uppercase;letter-spacing:.12em}
+.folio small:before{content:'';width:26px;height:2px;background:currentColor}
+.folio h1,.folio h2{font:normal min(10.9vw,154px)/.87 'Times New Roman',serif;letter-spacing:-.068em;margin:32px 0}
+.folio em{font-style:italic}
+.folio p{font-weight:400;font-size:21px;max-width:65ch;color:#414854;margin:18px 0}
+.folio .intro p{max-width:44ch}
+.folio .cta{border-radius:40px;padding:16px 25px;background:var(--blue);color:white;width:fit-content;margin-top:30px;transition:transform .25s}
+.folio .cta:hover{color:white;background:#15359d;transform:translateY(-3px)}
+.folio figure{position:relative}
+.folio figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:49% 49% 6px 6px}
+.folio figure svg{position:absolute;width:47%;bottom:4%;left:-26%;fill:none;stroke:var(--blue);stroke-width:1.6;animation:spin 48s linear infinite}
+.folio h2{font-size:clamp(42px,6vw,86px);line-height:1.02;margin:18px 0 46px}
+.folio .product{display:grid;grid-template-columns:52px 36% 1fr 32px;border-top:1px solid #cdcec9;padding:24px 0;gap:16px}
+.folio .product:hover{background:#eef1fb}
+.folio .product p{font-size:18px;margin:0}
+.folio h3,.folio footer>a{font-size:clamp(24px,2.6vw,39px);letter-spacing:-.04em}
+.folio footer nav{margin-top:70px;border-top:1px solid #cdcec9;border-bottom:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes appear{from{transform:translateY(16px);opacity:.5}}
+@media(prefers-reduced-motion:no-preference){
+ .folio .intro{animation:appear .65s ease-out}
+}
+@media(prefers-reduced-motion:reduce){
+ html:has(.folio){scroll-behavior:auto}
+ .folio *{animation:none!important;transition:none!important}
+ .folio .cta:hover{transform:none}
+}
+@media(max-width:800px){
+ .folio{font-size:15px}
+ .folio .mark{font-size:26px}
+ .folio nav{gap:4vw}
+ .folio nav a{gap:3px}
+ .folio small{font-size:10px;letter-spacing:.08em;gap:6px}
+ .folio small:before{width:14px}
+ .folio header{padding:16px 0}
+ .folio section,.folio footer{padding:50px 0}
+ .folio .intro{display:block;padding:38px 0}
+ .folio h1{font-size:min(23vw,120px);margin:22px 0}
+ .folio p,.folio .product p{font-size:17px}
+ .folio .cta{margin-top:22px;padding:14px 20px}
+ .folio figure{width:min(78%,390px);margin:36px 0 0 auto}
+ .folio .product{grid-template-columns:28px 1fr 24px;gap:12px}
+ .folio .product p{grid-area:2/1/3/4}
+ .folio h2{margin-bottom:28px}
+}
