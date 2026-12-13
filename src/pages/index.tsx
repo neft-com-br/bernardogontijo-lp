@@ -1,6 +1,6 @@
 import Head from 'next/head';
 import Image from 'next/image';
-import { ArrowDown, ArrowUpRight, AudioLines, Video, CalendarCheck, Sprout, ShieldCheck } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, AudioLines, Video, CalendarCheck, Sprout, ShieldCheck, ScanFace } from 'lucide-react';
 
 const products = [
   { name: 'Neft', domain: 'neft.com.br', Icon: AudioLines, text: 'Atendimento para empresas e concessionárias. A equipe acompanha as conversas e assume quando o cliente precisa falar com uma pessoa.' },
@@ -8,10 +8,11 @@ const products = [
   { name: 'OláSUS', domain: 'olasus.com.br', Icon: CalendarCheck, text: 'Confirmação de consultas pelo WhatsApp para unidades de saúde que usam o prontuário eletrônico PEC e-SUS.' },
   { name: 'Qual Minha Origem', domain: 'qualminhaorigem.com.br', Icon: Sprout, text: 'Rastreabilidade de alimentos da lavoura à mesa. Quem compra pode conhecer a origem do que consome.' },
   { name: 'Hextrue', domain: 'hextrue.com', Icon: ShieldCheck, text: 'Segurança digital para empresas. A Hextrue realiza testes de segurança, monitora ameaças e ajuda equipes a responder a incidentes.' },
+  { name: 'Certevera', domain: 'certevera.com', Icon: ScanFace, text: 'Verificação de identidade por vídeo. Uma IA conduz a entrevista, compara o rosto com o documento e analisa as respostas.' },
 ];
 const url = 'https://bernardogontijo.com/';
 const title = 'Bernardo Gontijo | Fundador da Neft e engenheiro de software';
-const description = 'Conheça a trajetória de Bernardo Gontijo em Belo Horizonte e os produtos que desenvolve com sua equipe: Neft, Videochamada, OláSUS e Qual Minha Origem.';
+const description = 'Conheça a trajetória de Bernardo Gontijo em Belo Horizonte e os produtos que desenvolve com sua equipe: Neft, Videochamada, OláSUS, Qual Minha Origem, Hextrue e Certevera.';
 const image = url + 'images/IMG_4274.jpeg';
 const linkedin = 'https://www.linkedin.com/in/bernardo-gontijo/';
 const github = 'https://github.com/bernardogontijo';

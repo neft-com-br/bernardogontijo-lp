@@ -1,25 +1,25 @@
 # LIFE-92
 
 ## Objective
-Show official domains for Videochamada and Hextrue on the products page
+Show official domains for Videochamada, Hextrue and Certevera on the products page
 
 ## Scope
 Implement the stated objective in this repository; preserve unrelated behavior.
 
 ## Definition of done
-Both domains are visible clickable links on desktop and mobile in production
+All three domains are visible clickable links on desktop and mobile in production
 
 ## Decisions and findings
-Use one portfolio list for all five links. Both requested sites returned HTTP 200. Preserve full-row navigation.
+Use one portfolio list for all six links. Videochamada and Hextrue returned HTTP 200. Preserve full-row navigation. Added Certevera per follow-up based on certevera.com.
 
 ## Readers of changed state
 None.
 
 ## Implementation and verification
-Render the same domain used in href below each heading. Verify exported HTML and public screenshots.
+Render the same domain used in href below each heading. TypeScript and build passed. SHIP review. Playwright verified all five labels and destinations at 390 and 1440 px, 6.53:1 contrast. See ~/artifacts/LIFE-92/pre*.png.
 
 ## Delivery and next steps
-Woodpecker master push, verify version.json.
+Pushed a73b267. Woodpecker pipeline 10 pending. Verify version.json and live screenshots after publication.
 
 ## Memory
-Link reusable decisions and verified findings saved through the memory MCP; do not copy every log or invent a memory entry.
+agent:20261213154048774079
