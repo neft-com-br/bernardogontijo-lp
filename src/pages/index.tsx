@@ -7,6 +7,7 @@ const products = [
   { name: 'Videochamada', domain: 'videochamada.com.br', Icon: Video, text: 'API para integrar chamadas de vídeo a sites e aplicativos. O usuário entra na sala sem sair do produto que já usa.' },
   { name: 'OláSUS', domain: 'olasus.com.br', Icon: CalendarCheck, text: 'Confirmação de consultas pelo WhatsApp para unidades de saúde que usam o prontuário eletrônico PEC e-SUS.' },
   { name: 'Qual Minha Origem', domain: 'qualminhaorigem.com.br', Icon: Sprout, text: 'Rastreabilidade de alimentos da lavoura à mesa. Quem compra pode conhecer a origem do que consome.' },
+  { name: 'Hextrue', domain: 'hextrue.com', Icon: ShieldCheck, text: 'Segurança digital para empresas. A Hextrue realiza testes de segurança, monitora ameaças e ajuda equipes a responder a incidentes.' },
 ];
 const url = 'https://bernardogontijo.com/';
 const title = 'Bernardo Gontijo | Fundador da Neft e engenheiro de software';
@@ -62,13 +63,8 @@ export default function Home() {
         <h2>Produtos e empresas</h2>
         {products.map(({name, domain, Icon, text}) =>
           <a className="product" href={'https://' + domain + '/'} key={domain}>
-            <Icon/><h3>{name}</h3><p>{text}</p><ArrowUpRight/>
+            <Icon/><div><h3>{name}</h3><span>{domain}</span></div><p>{text}</p><ArrowUpRight/>
           </a>)}
-        <a className="product" href="https://hextrue.com">
-          <ShieldCheck/><h3>Hextrue</h3>
-          <p>Segurança digital para empresas. A Hextrue realiza testes de segurança, monitora ameaças e ajuda equipes a responder a incidentes.</p>
-          <ArrowUpRight/>
-        </a>
       </section>
       <section id="sobre">
         <small>Sobre mim</small>

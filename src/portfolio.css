@@ -30,6 +30,7 @@ body:has(.folio)::before {display:none}
 .folio figure svg{position:absolute;width:47%;bottom:4%;left:-26%;fill:none;stroke:var(--blue);stroke-width:1.6;animation:spin 48s linear infinite}
 .folio h2{font-size:clamp(42px,6vw,86px);line-height:1.02;margin:18px 0 46px}
 .folio .product{display:grid;grid-template-columns:52px 36% 1fr 32px;border-top:1px solid #cdcec9;padding:24px 0;gap:16px}
+.folio .product span{display:block;font-size:16px;overflow-wrap:anywhere}
 .folio .product:hover{background:#eef1fb}
 .folio .product p{font-size:18px;margin:0}
 .folio h3,.folio footer>a{font-size:clamp(24px,2.6vw,39px);letter-spacing:-.04em}
