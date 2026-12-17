@@ -1,25 +1,25 @@
 # LIFE-101
 
 ## Objective
-Make each CDL prompt interview the participant rather than prescribe a worked example. Teach Google Drive setup and record management. Place the supplied audio and approval sequence immediately after slide 13 and before the four Cs.
+Provide a reusable SOUL.md instruction for recording every task request and follow-up with a verified audit trail, for one person using their private Google Drive and agent. End the deck with a standalone thank-you slide.
 
 ## Scope
-Publish only the standalone participant guide and its ZIP under /cdl/. The slides are a separate document for the presenter. The static guide collects no data. Participants use their own training folder and agent connector.
+The public /cdl/ guide, downloadable agent instructions and ZIP builder. The presenter deck is separate from the site. Preserve the safety slide with private audio on page 2, level-setting on page 3 and article approval sequence on pages 14–16.
 
 ## Definition of done
-Open the guide and deep links via HTTPS without authentication. Read and copy each prompt on mobile. The downloadable folder must match the guide, contain reusable templates and distinguish proposed rules from approved ones. Use one read-only Google Drive check, a directory and file policy, a manual fallback, blank models and six reusable interview prompts with no seeded workflow or approvals. Check the process handoff. Keep the recording out of the public kit and support offline presentation playback. Verify PDF and HTML QR codes against the deployed guide.
+One copyable instruction, identical in the daily prompt and SOUL.md in the ZIP, with installation and fallback instructions. Step 04 must require the policy. Every task has one file, source, dates, status, next step, evidence, permissions and append-only history. Check for duplicates, preserve prior content, re-read before confirming. Keep recording separate from execution and never claim an unverified write. Validate links and guide parity on desktop and mobile. No team exercises, handoffs or delegation to other people in the guide, templates, deck or notes. Deliver the current deck privately.
 
 ## Decisions and findings
-Use a single participant-defined workflow throughout. Separate prompts from blank templates. Require explicit source, review and exceptions. Retain anchor names and kit URL. The slide deck is delivered privately on the board.
+Build on the latest single-file kit. Treat the agent policy as text participants install in their own agent. Keep the guide static. No account changes or access to participant data.
 
 ## Readers of changed state
-The ZIP builder reads the access rules, six blank models and seven prompts. Slide anchors are stable. Regenerate the kit and verify its contents against the rendered page.
+The archive builder reads the eight prompts and templates from the guide. Preserve fragment navigation, previous QR targets and manual mode. Keep the daily prompt and distribution files synchronized.
 
 ## Implementation and verification
-Check build, guide, six prompts, public archive, QR codes, offline playback and private PDF fallback.
+Check build, archive, copy, download, fallback, deck and QR targets against production.
 
 ## Delivery and next steps
-Verify the public version and private presentation downloads.
+Verify deployed revision and private downloads.
 
 ## Memory
-Mobile access requires a direct PDF fallback.
+Use the latest one-file-per-task model and keep the recording private.
