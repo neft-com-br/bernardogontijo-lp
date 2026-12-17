@@ -21,9 +21,27 @@ scripts/pack-cdl.py reads prompts/rules/templates from index.html: updated to 8 
 
 ## Implementation and verification
 ops delivery tests: exit 0 (build). ZIP unpacked and grepped: no cdl/oficina/fict/entrada/treino/simulad matches; 8 files.
+Frontend light tier (copy-only, existing styles): contrast on #faf9f5 — body #414854 8.74, text #151921 16.71, link #214bd7 6.53, button #fff/#214bd7 6.88, pre #151921/#eeefe9 15.22; all pass AA.
+Deployed screenshots (commit 9ba12b2): /tmp/life102/desk-dia.png, desk-tarefa.png (1440x900), mob-tarefa.png, mob-dia.png (390x844).
 
 ## Delivery and next steps
-Publication pending.
+Pushed 9ba12b2 to master; Woodpecker #14 success; https://bernardogontijo.com/version.json serves 9ba12b2; live ZIP re-downloaded and grepped clean. Deck v7 PDF/HTML/ZIP attached to LIFE-102.
 
 ## Memory
-Link reusable decisions and verified findings saved through the memory MCP; do not copy every log or invent a memory entry.
+agent:20261217181326893045 (kit structure and real-use decision).
+
+<!-- delivery-proof:start -->
+## Collector deployment evidence
+
+Source: revision-bound delivery receipt. This proves only the recorded path; it does not imply an authenticated end-to-end user journey.
+
+```json
+{
+  "url": "https://bernardogontijo.com/version.json",
+  "expected": "9ba12b21a103187c4b3b13dec56421cee4060ebb",
+  "actual": "9ba12b21a103187c4b3b13dec56421cee4060ebb",
+  "status": 200,
+  "source": "served_version"
+}
+```
+<!-- delivery-proof:end -->
