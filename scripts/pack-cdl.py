@@ -1,10 +1,10 @@
-"""Build the private Drive folder template from the public second-brain guide."""
+"""Build the private Drive folder template from the archived second-brain guide."""
 import re
 from html import unescape
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-root = Path('public/cdl')
+root = Path('archive/cdl')
 page = (root / 'index.html').read_text(encoding='utf-8')
 records = re.findall(r'<pre data-file="([^"]+)">([^<]+)</pre>', page)
 prompts = [unescape(body) for body in re.findall(r'<p class="prompt">([^<]+)</p>', page)]
